@@ -1,0 +1,6 @@
+[submodule "And64InlineHook"]
+	path = third_party/And64InlineHook
+	url = https://github.com/Rprop/And64InlineHook.git
+[submodule "imgui"]
+	path = third_party/imgui
+	url = https://github.com/ocornut/imgui.git

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+build/
+out/
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+*.key
+*.pem
